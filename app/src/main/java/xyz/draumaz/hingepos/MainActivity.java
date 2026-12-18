@@ -67,7 +67,7 @@ public class MainActivity extends Activity implements SensorEventListener {
 
     @Override
     public void onSensorChanged(SensorEvent event) {
-        view.setLabel(String.format(Locale.US, "%.2f", event.values[0]));
+        view.setLabel(String.format(Locale.US, "%.4f", event.values[0]));
     }
 
     @Override
@@ -98,7 +98,7 @@ public class MainActivity extends Activity implements SensorEventListener {
             super.onSizeChanged(w, h, oldw, oldh);
             if (w <= 0 || h <= 0) return;
             paint.setTextSize(100f);
-            float sampleWidth = paint.measureText("360.00");
+            float sampleWidth = paint.measureText("360.0000");
             float sizeForWidth = 100f * (w * 0.86f) / sampleWidth;
             paint.setTextSize(Math.min(sizeForWidth, h * 0.5f));
         }

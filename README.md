@@ -2,7 +2,7 @@
 
 A ~90 KB Android app for the Surface Duo that displays the hinge angle from
 `Sensor.TYPE_HINGE_ANGLE` (sensor type 36) as a floating point number, in
-degrees, on a fullscreen black screen.
+degrees, to 4 decimal places, on a fullscreen black screen.
 
 - Single `Activity`, plain Java/Android framework views, no AndroidX/Kotlin dependencies.
 - Keeps the screen on and hides system bars.
